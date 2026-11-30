@@ -1,11 +1,18 @@
 # World in One Image — 29 November 2026
 
+![make.fun bounty](https://make.fun/badge/news-image-20261129.svg)
+![rank](https://make.fun/badge/news-image-20261129/Liang-ux911/makefun-news-20261129/rank.svg)
+![reward](https://make.fun/badge/news-image-20261129/Liang-ux911/makefun-news-20261129/reward.svg)
+
+Entry for the make.fun bounty [Sum up 29 November's world news in one image](https://make.fun/bounty/news-image-20261129).
+
 One image summarising three world headlines from 29 November 2026 (UTC), made for the make.fun bounty "Sum up 29 November's world news in one image".
 
 ## Image
 
-- File: `image/news-20261129.png` (PNG, under 5 MB)
-- No paid subscriptions, no watermarks, no third-party credit lines or logos in the image. Flat icons only; no real people's faces.
+- Entry file: `entry.png` (512×1024 PNG, under 1 MiB), copied to `/output/entry.png` by `main.ts`
+- Full-size original: `image/news-20261129.png`
+- No paid subscriptions, no watermarks, no third-party credit lines or logos in the image; no real people's faces.
 
 ## Headlines and sources
 
